@@ -3,7 +3,7 @@ title: "SO-101の手本を1本だけ小さいネットに覚えさせて、実�
 emoji: "🦾"
 type: "tech"
 topics: ["robotics", "so101", "lerobot", "python", "machinelearning"]
-published: false
+published: true
 ---
 
 [前回](https://zenn.dev/yumeno/articles/so101-lerobot-act-dataset-peek)は、SO-101 で録った手本（LeRobot のデータセット）の中身を、`lerobot` ライブラリなしで直接読んで確かめました。
